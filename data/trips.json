@@ -1,0 +1,62 @@
+[
+    {
+        "id": "2235177ee72df263",
+        "user_id": "153c7d3e1879ed4e",
+        "title": "trio",
+        "destination": "Kyoto",
+        "start_date": "2026-02-24",
+        "end_date": "2026-03-12",
+        "budget": 600000,
+        "items": [
+            {
+                "id": "c68afff91ea64af7",
+                "day_date": "2026-02-22",
+                "time": "10:07",
+                "title": "LAKE",
+                "location": "kyoto",
+                "cost": 23000
+            },
+            {
+                "id": "2cdf4c9c3dc556a8",
+                "day_date": "2026-02-23",
+                "time": "10:08",
+                "title": "shine",
+                "location": "kyoto",
+                "cost": 3000
+            }
+        ],
+        "expenses": [
+            {
+                "id": "3fb1be48f07e896e",
+                "category": "Food",
+                "amount": 2700,
+                "note": "lunch",
+                "paid_at": "2026-02-21"
+            }
+        ],
+        "created_at": "2026-02-21T13:04:47+01:00"
+    },
+    {
+        "id": "a4abd64116ecaec1",
+        "user_id": "153c7d3e1879ed4e",
+        "title": "bl shr",
+        "destination": "osaka",
+        "start_date": "2026-03-02",
+        "end_date": "2026-03-14",
+        "budget": 454,
+        "items": [],
+        "expenses": [],
+        "created_at": "2026-02-21T13:05:55+01:00"
+    },
+    {
+        "id": "2a4aead79958326c",
+        "user_id": "188e97432a6433be",
+        "title": "Spring",
+        "destination": "Kyoto",
+        "start_date": "2026-02-23",
+        "end_date": "2026-03-11",
+        "budget": 33333,
+        "items": [],
+        "expenses": []
+    }
+]
